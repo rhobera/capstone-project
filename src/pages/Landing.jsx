@@ -391,7 +391,7 @@ export default function Landing() {
         </div>
 
         <div className="max-w-7xl mx-auto px-6 mt-16 pt-8 border-t border-zinc-800 text-xs text-zinc-500 flex flex-col md:flex-row justify-between items-center gap-4">
-          <p>© 2026 Queuewise. All rights reserved. Made for your Capstone with ❤️</p>
+          <p>© 2026 Queuewise. All rights reserved.</p>
           <div className="flex gap-6">
             <a href="#" className="hover:text-white">Privacy</a>
             <a href="#" className="hover:text-white">Terms</a>
